@@ -12,11 +12,11 @@
         <p class="kelvin">suhu kelvin : </p>
         <p>Suhu Reamur : </p>
         <p>Suhu Farenheit : </p>
-
     </div>
     <script type="text/javascript">
         const celcius = 40;
-        
+        // const val = document.getElementsByTagName("div")[1].textContent
+        // const rheamur = 4/5* parseInt(val)
         document.getElementById("celcius").textContent += celcius;
         document.getElementsByTagName("p")[3].textContent += (9/5*celcius)+32
         document.querySelector("p.kelvin").textContent += celcius + 273
@@ -25,7 +25,7 @@
                 el.textContent += 4/5*celcius
             }
         })
-
+        // document.getElementsByTagName("p")[2].textContent += rheamur
     </script>
 </body>
 </html>
