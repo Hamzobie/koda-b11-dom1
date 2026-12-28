@@ -13,6 +13,7 @@ const result = document.getElementById("result")
             const celciusInput = parseInt(event.target.celcius.value)
             if(Number.isNaN(celciusInput)){
                 window.alert("Mohon masukan angka")
+                event.target.celcius.value = ""
             }else{
                 const kelvinOut = celciusInput + 273
                 const rheamurOut = 4/5 *celciusInput
@@ -23,5 +24,6 @@ const result = document.getElementById("result")
                 fahrenheit.textContent = "Suhu Fahrenheit : "+fahrenheitOut
                 divResult.append(h3, celcius, kelvin, rheamur, fahrenheit)
                 result.prepend(divResult)
+                event.target.celcius.value = ""
             }
         })
