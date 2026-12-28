@@ -8,24 +8,17 @@
 <body>
     <div>
         <h2>Membuat program konversi suhu dengan memanfaatkan DOM manipulation</h2>
-        <p id="celcius">Suhu celcius : </p>
-        <p class="kelvin">suhu kelvin : </p>
-        <p>Suhu Reamur : </p>
-        <p>Suhu Farenheit : </p>
+        <form id="conversion">
+            <label for="celcius">Masukan suhu celcius</label>
+            <div>
+                <input type="text" name="celcius">
+                <button>Submit</button>
+            </div>
+        </form>
+        <div id="result">
+
+        </div>
     </div>
-    <script type="text/javascript">
-        const celcius = 40;
-        // const val = document.getElementsByTagName("div")[1].textContent
-        // const rheamur = 4/5* parseInt(val)
-        document.getElementById("celcius").textContent += celcius;
-        document.getElementsByTagName("p")[3].textContent += (9/5*celcius)+32
-        document.querySelector("p.kelvin").textContent += celcius + 273
-        document.querySelectorAll("p").forEach(function(el, index){
-            if(el.textContent == "Suhu Reamur : "){
-                el.textContent += 4/5*celcius
-            }
-        })
-        // document.getElementsByTagName("p")[2].textContent += rheamur
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
