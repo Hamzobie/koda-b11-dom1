@@ -11,13 +11,17 @@ const result = document.getElementById("result")
             h3.textContent = "\nHasil Konversi"
             event.preventDefault()
             const celciusInput = parseInt(event.target.celcius.value)
-            const kelvinOut = celciusInput + 273
-            const rheamurOut = 4/5 *celciusInput
-            const fahrenheitOut = (celciusInput*9/5)+32
-            celcius.textContent = "Suhu cescius : "+celciusInput
-            kelvin.textContent = "Suhu Kelvin : "+kelvinOut
-            rheamur.textContent = "Suhu Rheamur : "+rheamurOut
-            fahrenheit.textContent = "Suhu Fahrenheit : "+fahrenheitOut
-            divResult.append(h3, celcius, kelvin, rheamur, fahrenheit)
-            result.prepend(divResult)
+            if(Number.isNaN(celciusInput)){
+                window.alert("Mohon masukan angka")
+            }else{
+                const kelvinOut = celciusInput + 273
+                const rheamurOut = 4/5 *celciusInput
+                const fahrenheitOut = (celciusInput*9/5)+32
+                celcius.textContent = "Suhu cescius : "+celciusInput
+                kelvin.textContent = "Suhu Kelvin : "+kelvinOut
+                rheamur.textContent = "Suhu Rheamur : "+rheamurOut
+                fahrenheit.textContent = "Suhu Fahrenheit : "+fahrenheitOut
+                divResult.append(h3, celcius, kelvin, rheamur, fahrenheit)
+                result.prepend(divResult)
+            }
         })
